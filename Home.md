@@ -1,1 +1,1 @@
-Welcome to the nmdc-server wiki!
+This is the technical user docs for NMDC Server
