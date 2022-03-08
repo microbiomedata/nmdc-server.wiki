@@ -1,15 +1,20 @@
 Some resources:
 
 * Documentation: https://data.microbiomedata.org/docs
+
+## Direct ID lookup
+
 * Study ID lookup: https://data.microbiomedata.org/api/study/gold:Gs0114663
 * Sample ID lookup: https://data.microbiomedata.org/api/biosample/gold:Gb0126437
 
-Search payload construction:
+## Search
 
-POST to https://data.microbiomedata.org/api/biosample/search?offset=0&limit=15
+* Sample search: https://data.microbiomedata.org/docs#/biosample/Search_for_biosamples_api_biosample_search_post
+* Study search: https://data.microbiomedata.org/docs#/study/Search_for_studies_api_study_search_post
 
 * See what you can search by using https://data.microbiomedata.org/api/summary
 * You can also interactively learn how to build search payloads by using the Chrome debug tools network inspector.
+* The POST body will be a search condition query (below)
 
 Example 1:
 
