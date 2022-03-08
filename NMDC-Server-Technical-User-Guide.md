@@ -1,0 +1,1 @@
+This is the technical user docs for NMDC Server
