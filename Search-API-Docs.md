@@ -12,9 +12,10 @@ Some resources:
 * Sample search: https://data.microbiomedata.org/docs#/biosample/Search_for_biosamples_api_biosample_search_post
 * Study search: https://data.microbiomedata.org/docs#/study/Search_for_studies_api_study_search_post
 
+Search is constructed by POST request with a JSON body that describes the query.
+
 * See what you can search by using https://data.microbiomedata.org/api/summary
 * You can also interactively learn how to build search payloads by using the Chrome debug tools network inspector.
-* The POST body will be a search condition query (below)
 
 Example 1:
 
