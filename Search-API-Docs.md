@@ -128,7 +128,7 @@ for item in query[0:20]:
     for omics in item["omics_data"]:
         for output in omics["outputs"]:
             if output["file_type"] == "Assembly Contigs":
-                print(output["url"])
+                print(f"https://data.microbiomedata.org{output['url']}")
 ```
 
 This example finds studies with James Stegen as PI:
