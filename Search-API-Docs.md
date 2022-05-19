@@ -2,6 +2,10 @@ Some resources:
 
 * Documentation: https://data.microbiomedata.org/docs
 
+## Authenticated endpoints
+
+Some of the API requires authentication.  You will be automatically authenticated if you are signed in with your ORCiD account on the data portal website.  As long as you have an active session in the portal, you can use the swagger API page.
+
 ## Direct ID lookup
 
 * Study ID lookup: https://data.microbiomedata.org/api/study/gold:Gs0114663
