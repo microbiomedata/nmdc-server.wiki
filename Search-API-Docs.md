@@ -6,6 +6,13 @@ Some resources:
 
 Some of the API requires authentication.  You will be automatically authenticated if you are signed in with your ORCiD account on the data portal website.  As long as you have an active session in the portal, you can use the swagger API page.
 
+## Programmatic Authentication
+
+This API relies on cookie auth.
+
+1. Find the session cookie for your current browser login chrome://settings/siteData?searchSubpage=microbiomedata&search=cookies
+1. Your CURL request will look like this:  `curl -X 'GET'   'https://data.dev.microbiomedata.org/api/metadata_submission?offset=0&limit=25'   -H 'accept: application/json' --cookie "session=PASTE_COOKIE_HERE"`
+
 ## Direct ID lookup
 
 * Study ID lookup: https://data.microbiomedata.org/api/study/gold:Gs0114663
