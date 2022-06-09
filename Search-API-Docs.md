@@ -10,7 +10,7 @@ Some of the API requires authentication.  You will be automatically authenticate
 
 This API relies on cookie auth.
 
-1. Find the session cookie for your current browser login chrome://settings/siteData?searchSubpage=microbiomedata&search=cookies
+1. Find the session cookie for your current browser login `chrome://settings/siteData?searchSubpage=microbiomedata&search=cookies`
 1. Your CURL request will look like this:  `curl -X 'GET'   'https://data.dev.microbiomedata.org/api/metadata_submission?offset=0&limit=25'   -H 'accept: application/json' --cookie "session=PASTE_COOKIE_HERE"`
 
 ## Direct ID lookup
