@@ -16,7 +16,7 @@ The NMDC Data Portal is build with these technologies
 
 ## General architecture
 
-![nmdc-diagram](nmdc-diagram.svg)
+![nmdc-diagram](https://user-images.githubusercontent.com/4214172/177613577-d8e1ad91-4f55-4bf6-8270-2dc17b4efb75.svg)
 
 ## API Documentation
 
