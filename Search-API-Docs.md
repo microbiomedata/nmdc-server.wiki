@@ -155,8 +155,8 @@ for item in query:
 
 The following searches for biosamples based on the following criteria
 - PI name ("Mitchel J. Doktycz")
-- Broad-scale Envioronmental Context ("terrestrial biome")
-- Environmental medium ("bulk soil")
+- Broad-scale Envioronmental Context ("terrestrial biome" [ENVO:00000446])
+- Environmental medium ("bulk soil" [ENVO:00005802])
 - Omics type ("metagenome")
 
 [Search Page](https://data.dev.microbiomedata.org/?q=ChwIABALGAMiFCJNaXRjaGVsIEouIERva3R5Y3oiChsIABASGAQiEyJ0ZXJyZXN0cmlhbCBiaW9tZSIKEwgAEBQYBCILImJ1bGsgc29pbCIKFAgAEAIYAiIMIk1ldGFnZW5vbWUiCg0IABADGAIiBSJKR0ki)
