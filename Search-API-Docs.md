@@ -167,6 +167,8 @@ Find all biosamples matching this criteria
 
 `POST` https://data.dev.microbiomedata.org/api/biosample/search
 
+[Try it out!](https://data.dev.microbiomedata.org/docs#/biosample/Search_for_biosamples_api_biosample_search_post)
+
 <details>
 <summary>Payload</summary>
 
@@ -845,6 +847,8 @@ Find the count of biosamples for each geographic location.
 
 `POST` https://data.dev.microbiomedata.org/api/biosample/facet
 
+[Try it out!](https://data.dev.microbiomedata.org/docs#/biosample/Get_all_values_of_an_attribute_api_biosample_facet_post)
+
 <details>
 <summary>Payload</summary>
 
@@ -907,6 +911,8 @@ Find the count of biosamples for each geographic location.
 Find the counts of biosamples collected in each month
 
 `POST` https://data.dev.microbiomedata.org/api/biosample/binned_facet
+
+[Try it out!](https://data.dev.microbiomedata.org/docs#/biosample/Get_all_values_of_a_non_string_attribute_with_binning_api_biosample_binned_facet_post)
 
 <details>
 <summary>Payload</summary>
