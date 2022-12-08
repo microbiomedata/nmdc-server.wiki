@@ -886,7 +886,7 @@ Find the count of biosamples for each geographic location.
             "table": "omics_processing"
         }
     ],
-    "attribute": "multiomics"
+    "attribute": "geo_loc_name"
 }
 ```
 
