@@ -43,7 +43,7 @@ Prerequisites:
 1. You must be logged into the data portal using your ORCiD
 1. Your account must be flagged as an administrator.  Administrator access can be granted on the user list page https://data.microbiomedata.org/users
 
-Execute the `POST /api/jobs/ingest` endpoint through the [swagger docs](https://data.microbiomedata.org/docs#/jobs/run_ingest_api_jobs_ingest_post).
+Execute the `POST /api/jobs/ingest` endpoint through the [swagger docs](https://data.microbiomedata.org/api/docs#/jobs/run_ingest_api_jobs_ingest_post).
 
 * You can choose to do a "fast" ingest by setting `skip_annotations` or setting the `function_limit`.  This ingest takes ~30 minutes.
 * A full ingest pulls all gene functions from Mongo and takes ~24 hours.
