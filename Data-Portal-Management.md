@@ -60,7 +60,7 @@ Go back to the workloads page and redeploy both the `backend` and `worker` servi
 
 ### Troubleshooting
 
-There is a simple locking mechanism to prevent multiple ingests from running concurrently. Occasionally, a task will get shut down ungracefully and you have to clear the lock out manually. To do that, just truncate the ingest_lock table on the production (not ingest) database. This can be done by gaining access to the "db" container's shell and starting a psql session with an unqualified `psql` command.
+There is a simple locking mechanism to prevent multiple ingests from running concurrently. Occasionally, a task will get shut down ungracefully and you have to clear the lock out manually. To do that, just truncate the ingest_lock table on the production (not ingest) database. This can be done by gaining access to the "db" container's shell and starting a psql session with an unqualified `psql` command. You may need to explicitly connect to the production database with a psql command like `\connect <PRODUCTION_DB_NAME>`. See your `.env` file to determine the production database name.
 
 ``` sql
 TRUNCATE TABLE ingest_lock;
