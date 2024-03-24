@@ -4,13 +4,13 @@ Here's a screenshot of the Data Portal's navbar:
 
 ![image](https://github.com/microbiomedata/nmdc-server/assets/134325062/484b00da-3665-48bb-aa6a-d1ed6ea6c5e0)
 
-Implemented in: https://github.com/microbiomedata/nmdc-server/blob/main/web/src/menus.ts
+This navbar is rendered from data in: https://github.com/microbiomedata/nmdc-server/blob/main/web/src/menus.ts
 
 Here's a screenshot of the website's navbar:
 
 ![image](https://github.com/microbiomedata/nmdc-server/assets/134325062/13f86157-5e6f-40d0-bf6f-e2c5987186a8)
 
-Implemented in the WordPress database (via the WordPress admin dashboard).
+This navbar is rendered from data in the WordPress database (and is managed via the WordPress admin dashboard).
 
 ## Tips
 
