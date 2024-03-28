@@ -46,3 +46,5 @@ curl https://raw.githubusercontent.com/microbiomedata/nmdc-server/main/web/src/m
 # Or, to download it as a file:
 curl -o /tmp/menus.ts https://raw.githubusercontent.com/microbiomedata/nmdc-server/main/web/src/menus.ts
 ```
+
+Here's an [online tool](https://www.diffnow.com/) you can use to `diff` two files, without running any commands locally.
