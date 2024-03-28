@@ -1,1 +1,3 @@
-This is the technical user docs for NMDC Server
+Welcome to the `nmdc-server` wiki.
+
+Refer to the `Pages` panel for a list of wiki articles.
