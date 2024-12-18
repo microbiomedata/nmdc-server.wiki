@@ -7,11 +7,14 @@ Some resources:
 Some of the API requires authentication.  You will be automatically authenticated if you are signed in with your ORCiD account on the data portal website.  As long as you have an active session in the portal, you can use the swagger API page.
 
 ## Programmatic Authentication
+In order to make Authenticated calls programmatically, you'll need to obtain an access token.
 
-This API relies on cookie auth.
-
-1. Find the session cookie for your current browser login `chrome://settings/siteData?searchSubpage=microbiomedata&search=cookies`
-1. Your CURL request will look like this:  `curl -X 'GET'   'https://data.dev.microbiomedata.org/api/metadata_submission?offset=0&limit=25'   -H 'accept: application/json' --cookie "session=PASTE_COOKIE_HERE"`
+1. Log in to the NMDC Data portal: https://data.microbiomedata.org
+2. Navigate to your user page by clicking your name in the top right corner
+3. Under "Developer Tools," copy the refresh token
+4. Use the API to exchange the refresh token for an access token: `curl -X POST 'https://data.microbiomedata.org/auth/refresh' -H "Content-Type: application/json" -d '{"refresh_token": "PASTE_REFRESH_TOKEN_HERE"}'`
+5. Extract the access token from the response and store it somewhere for reuse
+6. These instructions, as well as details on how to use the access token for API calls is documented on the User page under "Developer Tools"
 
 ## Direct ID lookup
 
