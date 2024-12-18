@@ -18,8 +18,8 @@ In order to make Authenticated calls programmatically, you'll need to obtain an 
 
 ## Direct ID lookup
 
-* Study ID lookup: https://data.microbiomedata.org/api/study/gold:Gs0114663
-* Sample ID lookup: https://data.microbiomedata.org/api/biosample/gold:Gb0126437
+* Study ID lookup: https://data.microbiomedata.org/details/study/nmdc:sty-11-r2h77870
+* Sample ID lookup: https://data.microbiomedata.org/details/sample/nmdc:bsm-11-bd18tk15
 
 ## Search
 
