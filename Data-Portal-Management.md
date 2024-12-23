@@ -24,7 +24,7 @@ Information about how to use the search portal REST API can be found in the [wik
 
 ## Development documentation
 
-* [Server and client development documentation](https://github.com/microbiomedata/nmdc-server)
+* [Server and client development documentation](https://github.com/microbiomedata/nmdc-server/blob/main/docs/development.md)
 * [Client architecture notes](https://github.com/microbiomedata/nmdc-server/blob/main/web/README.md)
 
 ## Data Ingest
@@ -48,7 +48,7 @@ Execute the `POST /api/jobs/ingest` endpoint through the [swagger docs](https://
 * You can choose to do a "fast" ingest by setting `skip_annotations` or setting the `function_limit`.  This ingest takes ~30 minutes.
 * A full ingest pulls all gene functions from Mongo and takes ~24 hours.
 
-You should verify that the ingest job completed successfully by looking at the logs in [the worker](https://rancher2.spin.nersc.gov/p/c-fwj56:p-nlxq2/workload/deployment:nmdc-dev:worker) before moving on.
+You should verify that the ingest job completed successfully by looking at the logs in [the worker](https://rancher2.spin.nersc.gov/dashboard/c/c-tmq7p/explorer/apps.deployment/nmdc-dev/portal-worker#pods) before moving on.
 
 ### Step 2. Modify environment variables to swap prod/staging
 
@@ -57,6 +57,10 @@ In the rancher2 UI, select `Resources -> Secrets` from the toolbar and click on 
 ### Step 3. Restart the containers
 
 Go back to the workloads page and redeploy both the `backend` and `worker` services.  If the site doesn't work with the newest data, you can always revert the changes to the secrets provided you haven't started a new ingest.
+
+### Ingest via cron job
+
+Ingest is automated via a [cron job](https://rancher2.spin.nersc.gov/dashboard/c/c-tmq7p/explorer/batch.cronjob/nmdc-dev/portal-ingest?as=config#labels) in rancher2. In the `nmdc-dev` namespace, it runs nightly. In the `nmcd` namespace, it runs weekly on Sundays. Ad-hoc ingest can be performed by clicking "Run Now" from the 3-dot menu drop down. When ingest is done this way, API calls are made to rancher to automatically swap the secrets and restart the containers. Logs from these ingest runs are not stored in Redis, but can be accessed by viewing a recent run and clicking "View Logs."
 
 ### Troubleshooting
 
