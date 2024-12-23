@@ -162,15 +162,15 @@ The following searches for biosamples based on the following criteria
 - Environmental medium ("bulk soil" [ENVO:00005802])
 - Omics type ("metagenome")
 
-[Search Page](https://data.microbiomedata.org/?q=ChQIABACGAIiDCJNZXRhZ2Vub21lIgocCAAQCxgDIhQiTWl0Y2hlbCBKLiBEb2t0eWN6IgobCAAQEhgEIhMidGVycmVzdHJpYWwgYmlvbWUiChMIABAUGAQiCyJidWxrIHNvaWwi)
+[Search Page](https://data-dev.microbiomedata.org/?q=ChQIABACGAIiDCJNZXRhZ2Vub21lIgocCAAQCxgDIhQiTWl0Y2hlbCBKLiBEb2t0eWN6IgobCAAQEhgEIhMidGVycmVzdHJpYWwgYmlvbWUiChMIABAUGAQiCyJidWxrIHNvaWwi)
 
 ## Search
 
 Find all biosamples matching this criteria
 
-`POST` https://data.dev.microbiomedata.org/api/biosample/search
+`POST` https://data-dev.microbiomedata.org/api/biosample/search
 
-[Try it out!](https://data.dev.microbiomedata.org/docs#/biosample/Search_for_biosamples_api_biosample_search_post)
+[Try it out!](https://data-dev.microbiomedata.org/docs#/biosample/Search_for_biosamples_api_biosample_search_post)
 
 <details>
 <summary>Payload</summary>
@@ -848,9 +848,9 @@ Find all biosamples matching this criteria
 
 Find the count of biosamples for each geographic location.
 
-`POST` https://data.dev.microbiomedata.org/api/biosample/facet
+`POST` https://data-dev.microbiomedata.org/api/biosample/facet
 
-[Try it out!](https://data.dev.microbiomedata.org/docs#/biosample/Get_all_values_of_an_attribute_api_biosample_facet_post)
+[Try it out!](https://data-dev.microbiomedata.org/docs#/biosample/Get_all_values_of_an_attribute_api_biosample_facet_post)
 
 <details>
 <summary>Payload</summary>
@@ -913,9 +913,9 @@ Find the count of biosamples for each geographic location.
 
 Find the counts of biosamples collected in each month
 
-`POST` https://data.dev.microbiomedata.org/api/biosample/binned_facet
+`POST` https://data-dev.microbiomedata.org/api/biosample/binned_facet
 
-[Try it out!](https://data.dev.microbiomedata.org/docs#/biosample/Get_all_values_of_a_non_string_attribute_with_binning_api_biosample_binned_facet_post)
+[Try it out!](https://data-dev.microbiomedata.org/docs#/biosample/Get_all_values_of_a_non_string_attribute_with_binning_api_biosample_binned_facet_post)
 
 <details>
 <summary>Payload</summary>
