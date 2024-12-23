@@ -34,7 +34,7 @@ Search is constructed by POST request with a JSON body that describes the query.
 Example 1:
 
 ``` json
-{"conditions":[{"value":"gold:Gs0114675","table":"study","op":"==","field":"study_id"}],"data_object_filter":[]}
+{"conditions":[{"value":"nmdc:sty-11-r2h77870","table":"study","op":"==","field":"study_id"}],"data_object_filter":[]}
 ```
 
 Example 2:
@@ -123,13 +123,13 @@ With that code loaded you can perform queries such as:
 ```python
 query = (BiosampleQuery()
     .filter(ecosystem_type="Soil")
-    .filter(item="gene_function", id="KEGG.ORTHOLOGY:K00003"))
+    .filter(item="kegg_function", id="KEGG.ORTHOLOGY:K00003"))
 
 for item in query[0:5]:
     print(item["name"])
 ```
 
-Filters assume the fields apply to the current query type, which in this example allows searching by `ecosystem_type` without specifying the `item`. Gene functions, on the other hand, must be joined in so the `item="gene_function"` is necessary to indicate the `id` field applies a gene function.
+Filters assume the fields apply to the current query type, which in this example allows searching by `ecosystem_type` without specifying the `item`. Gene functions, on the other hand, must be joined in so the `item="kegg_function"` is necessary to indicate the `id` field applies a gene function.
 
 The slicing operation `[0:5]` on the query above sets an offset and limit on the search to retrieve partial results.
 
@@ -162,7 +162,7 @@ The following searches for biosamples based on the following criteria
 - Environmental medium ("bulk soil" [ENVO:00005802])
 - Omics type ("metagenome")
 
-[Search Page](https://data.dev.microbiomedata.org/?q=ChwIABALGAMiFCJNaXRjaGVsIEouIERva3R5Y3oiChsIABASGAQiEyJ0ZXJyZXN0cmlhbCBiaW9tZSIKEwgAEBQYBCILImJ1bGsgc29pbCIKFAgAEAIYAiIMIk1ldGFnZW5vbWUiCg0IABADGAIiBSJKR0ki)
+[Search Page](https://data.microbiomedata.org/?q=ChQIABACGAIiDCJNZXRhZ2Vub21lIgocCAAQCxgDIhQiTWl0Y2hlbCBKLiBEb2t0eWN6IgobCAAQEhgEIhMidGVycmVzdHJpYWwgYmlvbWUiChMIABAUGAQiCyJidWxrIHNvaWwi)
 
 ## Search
 
