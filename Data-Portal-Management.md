@@ -11,7 +11,7 @@ The NMDC Data Portal is build with these technologies
 
 ### Software versions
 
-* [Python version dependencies](https://github.com/microbiomedata/nmdc-server/blob/main/setup.py)
+* [Python version dependencies](https://github.com/microbiomedata/nmdc-server/blob/main/pyproject.toml)
 * [Javascript version dependencies](https://github.com/microbiomedata/nmdc-server/blob/main/web/package.json)
 
 ## General architecture
