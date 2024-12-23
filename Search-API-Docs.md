@@ -10,11 +10,11 @@ Some of the API requires authentication.  You will be automatically authenticate
 In order to make Authenticated calls programmatically, you'll need to obtain an access token.
 
 1. Log in to the NMDC Data portal: https://data.microbiomedata.org
-2. Navigate to your user page by clicking your name in the top right corner
+2. Navigate to your user page by clicking your name in the top right corner or clicking [this link](https://data-dev.microbiomedata.org/user).
 3. Under "Developer Tools," copy the refresh token
 4. Use the API to exchange the refresh token for an access token: `curl -X POST 'https://data.microbiomedata.org/auth/refresh' -H "Content-Type: application/json" -d '{"refresh_token": "PASTE_REFRESH_TOKEN_HERE"}'`
 5. Extract the access token from the response and store it somewhere for reuse
-6. These instructions, as well as details on how to use the access token for API calls is documented on the User page under "Developer Tools"
+6. These instructions, as well as details on how to use the access token for API calls is documented on the [User page](https://data-dev.microbiomedata.org/user) under "Developer Tools"
 
 ## Direct ID lookup
 
