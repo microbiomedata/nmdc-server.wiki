@@ -61,6 +61,7 @@ sequenceDiagram
     fe-->>wb  : 
     fe-->>wb  :
     fe-->>wb  :
+    wb->>wb   : Build ZIP file from chunks
     wb-->>user: Display generic<br>"Download finished" message
 
 ```
