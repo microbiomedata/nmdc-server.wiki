@@ -51,6 +51,7 @@ sequenceDiagram
     fe-->>wb  : 
     wb-->>user: Display generic<br>"Save as..." prompt
     Note left of wb: I assume the web browser<br>displays this when an initial<br>HTTP response header arrives
+    user->>wb: 4. Enter destination file path
     zs-->>be  : (Chunk of ZIP file)
     zs-->>be  : 
     zs-->>be  : 
