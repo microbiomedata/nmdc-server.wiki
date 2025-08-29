@@ -46,7 +46,7 @@ sequenceDiagram
     net-->zs  : 
     net-->zs  : 
     Note left of net: I don't know whether<br>ZipStreamer builds the<br>entire ZIP file before<br>beginning to stream<br>the first chunk of it
-    zs-->>be  : (HTTP response header<br>and/or chunk of ZIP file)
+    zs-->>be  :
     be-->>fe  :
     fe-->>wb  : 
     wb-->>user: Display generic<br>"Save as..." prompt
